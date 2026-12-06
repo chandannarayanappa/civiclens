@@ -1,0 +1,14 @@
+{
+  "budget": [
+    {
+      "category": "Library programs",
+      "planned_cents": 120000,
+      "actual_cents": 114000
+    },
+    {
+      "category": "Street maintenance",
+      "planned_cents": 650000,
+      "actual_cents": 710000
+    }
+  ]
+}
